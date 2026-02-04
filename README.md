@@ -90,3 +90,8 @@ The primary objective of this task is to conduct security testing on a sample we
 
 # Output
 
+valid login test
+![Image](https://github.com/user-attachments/assets/940bed8a-9469-454e-abd3-95c6ba4791cf)
+
+
+invalid login test
